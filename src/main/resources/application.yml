@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: shop-sphere
+  profiles:
+    default: local
+
+server:
+  port: 9091
